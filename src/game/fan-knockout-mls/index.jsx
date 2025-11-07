@@ -1,5 +1,10 @@
+import { useEffect } from "react";
+
 export default function FanKnockoutMls() {
-    console.log("HI")
+    
+  useEffect(()=>{
+    document.title = 'Fan Knockout'
+  },[])
     return (
       <iframe
         className="h-screen w-screen"
